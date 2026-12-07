@@ -1,7 +1,7 @@
 import * as Comlink from "comlink";
 import { type ClipboardAction, PasteBuffer } from "./clipboard.ts";
 import { observeOwnedPromise } from "./promise-owner.ts";
-import type { DriverDiagnostic } from "./diagnostic.ts";
+import { type DriverDiagnostic, emitDiagnostic } from "./diagnostic.ts";
 import { cloneableError, markEnvironmentError, markKnownUpstreamError } from "./error.ts";
 import { ImageRepository } from "./image.ts";
 import type { PoBKey } from "./keyboard.ts";
@@ -314,7 +314,7 @@ export class DriverWorker {
     data?: Record<string, unknown>,
     level: DriverDiagnostic["level"] = "info",
   ) {
-    this.onDiagnostic?.({ phase, event, data, level });
+    emitDiagnostic(this.onDiagnostic, { phase, event, data, level });
   }
 
   private resolveImports(module: DriverModule): Imports {
