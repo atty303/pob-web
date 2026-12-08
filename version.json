@@ -3,6 +3,11 @@
     "head": "v2.68.1",
     "versions": [
       {
+        "value": "v2.69.1",
+        "date": "2026-12-06T04:46:58Z",
+        "testResult": "failed"
+      },
+      {
         "value": "v2.69.0",
         "date": "2026-11-24T12:20:54Z",
         "testResult": "failed"
