@@ -236,6 +236,11 @@
     "head": "v0.23.1",
     "versions": [
       {
+        "value": "v0.25.0",
+        "date": "2026-12-11T09:46:50Z",
+        "testResult": "failed"
+      },
+      {
         "value": "v0.24.0",
         "date": "2026-12-08T15:35:41Z",
         "testResult": "failed"
